@@ -1,0 +1,57 @@
+{
+    "dependencies": null,
+    "incompatibleApps": null,
+    "info": {
+        "author": [
+            {
+                "company": null,
+                "email": "ali.zemour@gmail.com",
+                "name": "Ali Zemour"
+            }
+        ],
+        "classification": {
+            "categories": [
+                "Security, Fraud & Compliance"
+            ],
+            "developmentStatus": "Production/Stable",
+            "intendedAudience": "Security, IT Operations"
+        },
+        "commonInformationModels": null,
+        "description": "Collects any JSON API by filling in a form: key, password, bearer or OAuth 2, five kinds of paging, and a position that neither loses nor repeats events. No code, no licence key.",
+        "id": {
+            "group": null,
+            "name": "TA-universal_rest_api_for_splunk",
+            "version": "1.0.0"
+        },
+        "license": {
+            "name": null,
+            "text": null,
+            "uri": null
+        },
+        "privacyPolicy": {
+            "name": null,
+            "text": null,
+            "uri": null
+        },
+        "releaseDate": null,
+        "releaseNotes": {
+            "name": "README",
+            "text": "README.txt",
+            "uri": null
+        },
+        "title": "Universal REST API Add-on for Splunk"
+    },
+    "inputGroups": null,
+    "platformRequirements": null,
+    "schemaVersion": "2.0.0",
+    "supportedDeployments": [
+        "_standalone",
+        "_distributed",
+        "_search_head_clustering"
+    ],
+    "targetWorkloads": [
+        "_search_heads",
+        "_indexers"
+    ],
+    "tasks": null
+}
