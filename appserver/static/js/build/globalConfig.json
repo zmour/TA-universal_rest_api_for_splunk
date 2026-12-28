@@ -747,7 +747,7 @@
     "meta": {
         "name": "TA-universal_rest_api_for_splunk",
         "restRoot": "TA_universal_rest_api_for_splunk",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "displayName": "Universal REST API Add-on for Splunk",
         "schemaVersion": "0.0.10",
         "supportedThemes": [

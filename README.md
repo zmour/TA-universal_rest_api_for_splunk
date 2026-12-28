@@ -68,3 +68,7 @@ REST API is a trademark of its owner. This add-on is not affiliated with or endo
 ## License
 
 Apache-2.0. Bundled libraries keep their own license.
+
+## Release notes 1.0.1
+
+- Fixed: the bundled Python libraries now work with both Python 3.9 and Python 3.13. Version 1.0.0 failed to start on Python 3.9.
